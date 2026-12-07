@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py @zhenpu
+/src/backend/database.py @zhenpu
+/src/backend/routers/auth.py @zhenpu
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/ @zhenpu
